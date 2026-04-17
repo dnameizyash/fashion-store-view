@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f1a;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: fadeSlide 1.2s ease;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 2.8rem;   /* Bigger */
+  letter-spacing: 3px;
+}
+
+.hero-sub {
+  font-size: 1.2rem;   /* Bigger */
+  opacity: 0.8;
+}
+
+@keyframes fadeSlide {
+  from {opacity:0; transform: translateY(30px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+/* STORE GRID (FORCE 2 PER ROW) */
+.store-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* FIXED 2 PER ROW */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.store-card {
+  background: linear-gradient(145deg, #1a1a2e, #23234a);
+  border-radius: 20px;
+  padding: 25px 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.store-card:hover {
+  transform: scale(1.05);
+}
+
+/* LOGO BIGGER */
+.store-card img {
+  width: 90px;   /* Increased */
+  margin-bottom: 15px;
+}
+
+/* BRAND NAME BIGGER */
+.store-card span {
+  display: block;
+  font-size: 1.2rem;   /* Increased */
+  font-weight: 600;
+}
+
+/* STORE PAGE */
+.top-bar {
+  padding: 18px;
+  font-size: 1.6rem;  /* Bigger */
+  text-align: center;
+  background: rgba(255,255,255,0.05);
+}
+
+/* CATEGORY GRID */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* Better for mobile */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CATEGORY CARD */
+.category-card {
+  background: #1a1a2e;
+  border-radius: 15px;
+  padding: 30px;
+  font-size: 2rem;   /* Bigger emoji */
+  text-align: center;
+  transition: 0.3s;
+}
+
+.category-card p {
+  font-size: 1rem;   /* Bigger text */
+  margin-top: 10px;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+  background: #23234a;
+}
+
+/* FLOATING DOCK */
+.glass-dock {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 25px;
+  padding: 15px 25px;
+  border-radius: 50px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+}
+
+.glass-dock img {
+  width: 32px;  /* Bigger icons */
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.glass-dock img:hover {
+  transform: scale(1.2);
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .store-card img {
+    width: 80px;
+  }
+
+  .store-card span {
+    font-size: 1.1rem;
+  }
+}
